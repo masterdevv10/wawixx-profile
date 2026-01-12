@@ -1,0 +1,179 @@
+/* Dark tech theme */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  color: #e0e0e0;
+
+  /* Animated gradient background */
+  background: linear-gradient(-45deg, #0d0d0d, #111122, #0d0d0d, #1a1a2e);
+  background-size: 400% 400%;
+  animation: gradientMove 15s ease infinite;
+}
+
+/* Gradient animation */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Header styling */
+header {
+  background: rgba(0, 0, 0, 0.4); /* semi-transparent black overlay */
+  color: #00ffcc;                 /* switch text to neon for contrast */
+  padding: 25px;
+  font-size: 32px;
+  font-weight: bold;
+  text-shadow: 0 0 12px #00ffcc;
+  letter-spacing: 2px;
+  box-shadow: 0 0 20px rgba(0,255,204,0.4);
+  border-radius: 10px;            /* optional: rounded edges */
+}
+
+/* Flexbox container for profile + skills */
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 40px;
+  margin: 40px auto;
+  flex-wrap: wrap;
+  max-width: 1200px;
+}
+
+/* Profile card */
+.profile {
+  flex: 1;
+  max-width: 350px;
+  background: rgba(26, 26, 26, 0.6); /* semi-transparent */
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,255,204,0.5);
+  transition: transform 0.3s ease;
+}
+.profile:hover {
+  transform: translateY(-5px);
+}
+
+
+/* Skills card */
+.skills {
+  flex: 2;
+  min-width: 400px;
+  background: rgba(26, 26, 26, 0.6); /* semi-transparent */
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 20px rgba(0,255,204,0.5);
+  transition: transform 0.3s ease;
+}
+.skills:hover {
+  transform: translateY(-5px);
+}
+
+
+/* Profile picture */
+.profile-pic {
+  width: 25vw;
+  max-width: 280px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #00ffcc;
+  box-shadow: 0 0 20px #00ffcc;
+  margin: 20px auto;
+  display: block;
+}
+
+/* Headings */
+h2 {
+  color: #00ffcc;
+  text-shadow: 0 0 10px #0099ff;
+  margin-bottom: 15px;
+}
+
+/* Skills list */
+ul {
+  list-style: none;
+  padding: 0;
+}
+li {
+  background: #262626;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,153,255,0.4);
+  transition: background 0.3s ease;
+}
+li:hover {
+  background: #333333;
+}
+
+/* Buttons */
+button {
+  margin: 20px;
+  padding: 14px 28px;
+  font-size: 16px;
+  background: linear-gradient(90deg, #00ffcc, #0099ff);
+  color: black;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  text-shadow: 0 0 6px #00ffcc;
+  box-shadow: 0 0 12px rgba(0,255,204,0.6);
+  transition: all 0.3s ease;
+}
+button:hover {
+  background: linear-gradient(90deg, #0099ff, #00ffcc);
+  box-shadow: 0 0 20px #00ffcc;
+  transform: scale(1.05);
+}
+
+/* Hero section */
+.hero {
+  margin-top: 40px;
+  padding: 40px 20px;
+  border-radius: 15px;
+  background: rgba(20, 20, 20, 0.85); /* darker overlay */
+  color: #00ffcc;
+  text-shadow: 0 0 8px #0099ff;
+  box-shadow: 0 0 25px rgba(0,255,204,0.3);
+}
+
+.hero h1 {
+  margin: 0 0 10px 0;
+  font-size: 48px;
+}
+
+.hero p {
+  margin: 0 0 20px 0;
+  font-size: 20px;
+}
+
+.hero button {
+  padding: 14px 28px;
+  font-size: 18px;
+  background: linear-gradient(90deg, #00ffcc, #0099ff);
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  text-shadow: 0 0 6px #00ffcc;
+  box-shadow: 0 0 12px rgba(0,255,204,0.6);
+  transition: all 0.3s ease;
+}
+.hero button:hover {
+  background: linear-gradient(90deg, #0099ff, #00ffcc);
+  box-shadow: 0 0 20px #00ffcc;
+  transform: scale(1.05);
+}
+body {
+  background: url('4k gif.gif') no-repeat center center fixed;
+  background-size: cover; /* makes it fill the screen */
+}
+.about-me p {
+  margin-bottom: 20px; /* adds space after each paragraph */
+  line-height: 1.6;    /* improves readability */
+}
